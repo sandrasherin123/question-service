@@ -54,5 +54,9 @@ public class QuestionController {
 	public ResponseEntity<Integer> getQuizScore(@RequestBody List<Responses> resp){
 		return service.getScore(resp);
 	}
+		@PostMapping("getgrade")
+	public ResponseEntity<Integer> getQuizgrade(@RequestBody List<Responses> resp){
+		return service.getScore(resp);
+	}
 
 }
